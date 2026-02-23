@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPM SMK Muhammadiyah 7 | Official Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:'Poppins',sans-serif}
+    .glass{background:rgba(255,255,255,.85);backdrop-filter:blur(10px)}
+    .reveal{opacity:0; transform:translateY(24px); transition:all .6s ease}
+    .reveal.show{opacity:1; transform:translateY(0)}
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 w-full bg-white/80 backdrop-blur shadow z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <div class="flex items-center gap-3">
+      <img src="logoipmsmk.png" class="w-20 h-20" alt="Logo">
+      <span class="font-bold text-lg text-sky-700">IPM SMK MUHAMMADIYAH 7</span>
+    </div>
+    <nav class="hidden md:flex gap-8 font-medium">
+      <a href="#" class="hover:text-sky-600">Beranda</a>
+      <a href="#tentang" class="hover:text-sky-600">Tentang</a>
+      <a href="#pengurus" class="hover:text-sky-600">Pengurus</a>
+      <a href="#berita" class="hover:text-sky-600">Berita</a>
+      <a href="#galeri" class="hover:text-sky-600">Galeri</a>
+      <a href="#kontak" class="hover:text-sky-600">Kontak</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2 rounded-lg border">☰</button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+    <nav class="flex flex-col p-4 gap-3">
+      <a href="#" class="hover:text-sky-600">Beranda</a>
+      <a href="#tentang" class="hover:text-sky-600">Tentang</a>
+      <a href="#pengurus" class="hover:text-sky-600">Pengurus</a>
+      <a href="#berita" class="hover:text-sky-600">Berita</a>
+      <a href="#galeri" class="hover:text-sky-600">Galeri</a>
+      <a href="#kontak" class="hover:text-sky-600">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="pt-36 pb-32 bg-gradient-to-br from-sky-700 via-sky-600 to-cyan-500 text-white relative overflow-hidden">
+  <div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_top,_white,_transparent_60%)]"></div>
+  <div class="max-w-5xl mx-auto text-center relative z-10 reveal">
+    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">Ikatan Pelajar Muhammadiyah</h1>
+    <p class="text-lg max-w-3xl mx-auto">Pelajar Berkemajuan • Berakhlak Mulia • Berdaya Saing Global</p>
+    <div class="mt-10 flex flex-wrap justify-center gap-4">
+      <a href="#tentang" class="px-6 py-3 rounded-xl bg-white text-sky-700 font-semibold hover:scale-105 transition">Jelajahi</a>
+      <a href="#pengurus" class="px-6 py-3 rounded-xl border border-white font-semibold hover:bg-white hover:text-sky-700 transition">Pengurus</a>
+    </div>
+  </div>
+</section>
+
+<!-- TENTANG -->
+<section id="tentang" class="py-24 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-14 items-center">
+  <img src="Logo-IPM.png" class="rounded-3xl shadow-xl reveal" alt="Tentang IPM">
+  <div class="reveal">
+    <h2 class="text-4xl font-bold mb-6">Tentang IPM</h2>
+    <p class="leading-relaxed text-slate-600">Ikatan Pelajar Muhammadiyah (IPM) merupakan organisasi otonom Muhammadiyah yang bergerak dalam bidang pengkaderan, keilmuan, dan dakwah pelajar. IPM hadir untuk mencetak generasi pelajar Islam yang unggul, berakhlak, berkemajuan, serta mampu bersaing di tingkat global.</p>
+  </div>
+</section>
+
+<!-- pengurus -->
+<section id="spengurus" class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold mb-4 reveal">Pengurus Inti IPM SMEAON7</h2>
+    <p class="text-slate-500 mb-14 reveal">Pimpinan Ranting IPM SMK Muhammadiyah 7 Periode 2025–2026</p>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-10">
+
+      <!-- Ketua -->
+      <div onclick="openProfile(this)" data-name="M. Reza Afandi" data-role="Ketua Umum" data-class="XI Dkv" data-year="2024" data-img="foto/ketua.jpg" class="bg-white rounded-3xl shadow-lg p-8 hover:shadow-2xl hover:-translate-y-1 transition text-center cursor-pointer reveal">
+        <img src="reza.jpeg" class="w-36 h-36 mx-auto rounded-full object-cover mb-5 ring-4 ring-sky-500" alt="Ketua">
+        <h4 class="font-semibold text-lg">M. Reza Afandi</h4>
+        <p class="text-sky-600">Ketua Umum</p>
+      </div>
+
+      <!-- Sekretaris -->
+      <div onclick="openProfile(this)" data-name="Nindi Dwi Lestari" data-role="Sekretaris Umum" data-class="XI Akl" data-year="2024" data-img="foto/sekretaris.jpg" class="bg-white rounded-3xl shadow-lg p-8 hover:shadow-2xl hover:-translate-y-1 transition text-center cursor-pointer reveal">
+        <img src="nindi.jpeg" class="w-36 h-36 mx-auto rounded-full object-cover mb-5 ring-4 ring-sky-500" alt="Sekretaris">
+        <h4 class="font-semibold text-lg">Nindi Dwi Lestari</h4>
+        <p class="text-sky-600">Sekretaris Umum</p>
+      </div>
+
+      <!-- Bendahara -->
+      <div onclick="openProfile(this)" data-name="Selvin Mutiara Febrianty" data-role="Bendahara Umum" data-class="XI Akl" data-year="2024" data-img="foto/bendahara.jpg" class="bg-white rounded-3xl shadow-lg p-8 hover:shadow-2xl hover:-translate-y-1 transition text-center cursor-pointer reveal">
+        <img src="selpin.jpeg" class="w-36 h-36 mx-auto rounded-full object-cover mb-5 ring-4 ring-sky-500" alt="Bendahara">
+        <h4 class="font-semibold text-lg">Selvin Mutiara Febrianty</h4>
+        <p class="text-sky-600">Bendahara Umum</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BERITA -->
+<section id="berita" class="py-24 max-w-7xl mx-auto px-6">
+  <h2 class="text-4xl font-bold text-center mb-14 reveal">Berita & Kegiatan</h2>
+  <div class="grid md:grid-cols-3 gap-10">
+    <article class="bg-white rounded-3xl shadow overflow-hidden hover:shadow-xl transition reveal">
+      <img src="pelantikan.jpeg" class="w-full h-56 object-cover" alt="Kegiatan 1">
+      <div class="p-6">
+        <h3 class="font-semibold text-lg mb-2">Pelantikan Pengurus IPM</h3>
+        <p class="text-sm text-slate-600">Kegiatan pelantikan pengurus periode 2025–2026.</p>
+      </div>
+    </article>
+    <article class="bg-white rounded-3xl shadow overflow-hidden hover:shadow-xl transition reveal">
+      <img src="milad.jpg" class="w-full h-56 object-cover" alt="Kegiatan 2">
+      <div class="p-6">
+        <h3 class="font-semibold text-lg mb-2">MILAD SMK MUTU KDP</h3>
+        <p class="text-sm text-slate-600">Berbagai macam rangkaian kegiatan dalam rangka Milad smk muhammadiyah 7 kedungpring.</p>
+      </div>
+    </article>
+    <article class="bg-white rounded-3xl shadow overflow-hidden hover:shadow-xl transition reveal">
+      <img src="fortasi.jpeg" class="w-full h-56 object-cover" alt="Kegiatan 3">
+      <div class="p-6">
+        <h3 class="font-semibold text-lg mb-2">FORTASI 25/26</h3>
+        <p class="text-sm text-slate-600">Forum Ta'aruf Siswa.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section id="galeri" class="py-24 bg-slate-100">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-14 reveal">Galeri Dokumentasi</h2>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+      <img src="milad.jpg" class="rounded-2xl shadow hover:scale-105 transition reveal" alt="Galeri 1">
+      <img src="mutucup.jpg" class="rounded-2xl shadow hover:scale-105 transition reveal" alt="Galeri 2">
+      <img src="hariguru.jpeg" class="rounded-2xl shadow hover:scale-105 transition reveal" alt="Galeri 3">
+       <img src="cls.jpeg" class="rounded-2xl shadow hover:scale-105 transition reveal" alt="Galeri 3">
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="kontak" class="bg-sky-900 text-white py-16">
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+    <div class="reveal">
+      <h3 class="font-semibold mb-3">Tentang IPM</h3>
+      <p class="text-sm text-sky-100">Website resmi Pimpinan Ranting IPM SMK Muhammadiyah 7 Kdp.</p>
+    </div>
+    <div class="reveal">
+      <h3 class="font-semibold mb-3">Kontak</h3>
+      <p class="text-sm">Email: ipmsmea7@gmail.com</p>
+      <p class="text-sm">Instagram: @ipm_smeaon7</p>
+    </div>
+    <div class="reveal">
+      <h3 class="font-semibold mb-3">Alamat</h3>
+      <p class="text-sm">SMK Muhammadiyah 7</p>
+    </div>
+  </div>
+  <p class="text-center text-sm text-sky-200 mt-10">© 2026 IPM SMK Muhammadiyah 7 • All Rights Reserved</p>
+</footer>
+
+<!-- MODAL PROFILE -->
+<div id="profileModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50">
+  <div class="bg-white rounded-3xl max-w-md w-full p-8 relative animate-[fadeIn_.3s_ease]">
+    <button onclick="closeProfile()" class="absolute top-4 right-4 text-xl">✕</button>
+    <img id="mImg" class="w-36 h-36 rounded-full mx-auto object-cover ring-4 ring-sky-500 mb-5" />
+    <h3 id="mName" class="text-xl font-bold text-center"></h3>
+    <p id="mRole" class="text-center text-sky-600 mb-4"></p>
+    <div class="text-center text-slate-600 text-sm">
+      <p><b>Kelas:</b> <span id="mClass"></span></p>
+      <p><b>Angkatan:</b> <span id="mYear"></span></p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',e=>{
+      e.preventDefault();
+      document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+      mobileMenu.classList.add('hidden');
+    });
+  });
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting) entry.target.classList.add('show');
+    });
+  },{threshold:0.15});
+  reveals.forEach(el=>observer.observe(el));
+
+  // Modal profile
+  function openProfile(el){
+    document.getElementById('profileModal').classList.remove('hidden');
+    document.getElementById('profileModal').classList.add('flex');
+    document.getElementById('mName').innerText = el.dataset.name;
+    document.getElementById('mRole').innerText = el.dataset.role;
+    document.getElementById('mClass').innerText = el.dataset.class;
+    document.getElementById('mYear').innerText = el.dataset.year;
+    document.getElementById('mImg').src = el.dataset.img;
+  }
+  function closeProfile(){
+    document.getElementById('profileModal').classList.add('hidden');
+  }
+</script>
+
+</body>
+</html>
